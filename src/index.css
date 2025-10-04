@@ -1,0 +1,17 @@
+/*
+  Global styles powered by Tailwind CSS
+  - Includes Tailwind base, components, and utilities layers
+  - Adds minimal base adjustments for full-height layout
+*/
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+  }
+  body {
+    @apply antialiased text-gray-900 bg-white;
+  }
+}
